@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafael | Private Brokerage - Sudoeste</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #C5A059;
+            --dark: #000000;
+            --bg-card: #0d0d0d;
+            --font-title: 'Cinzel', serif;
+            --font-main: 'Montserrat', sans-serif;
+        }
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--dark); color: #fff; font-family: var(--font-main); -webkit-font-smoothing: antialiased; }
+
+        header {
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--gold);
+            background: radial-gradient(circle, #151515 0%, #000 100%);
+        }
+
+        header h1 { font-family: var(--font-title); font-size: clamp(2rem, 6vw, 4rem); letter-spacing: 12px; text-transform: uppercase; }
+        header h1 span { color: var(--gold); display: block; font-size: 0.4em; letter-spacing: 8px; margin-top: 10px; font-weight: 300; }
+
+        .portfolio { padding: 40px 10px; max-width: 1400px; margin: 0 auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 40px; }
+
+        .card { background: var(--bg-card); border: 1px solid #1a1a1a; display: flex; flex-direction: column; transition: 0.3s; }
+        .card:hover { border-color: var(--gold); }
+
+        /* ESPAÇO DO VÍDEO */
+        .video-container { position: relative; width: 100%; padding-top: 56.25%; background: #000; border-bottom: 1px solid #222; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+        .card-content { padding: 35px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; }
+        .card-tag { color: var(--gold); font-size: 0.7rem; letter-spacing: 3px; text-transform: uppercase; display: block; margin-bottom: 10px; }
+        .card-title { font-family: var(--font-title); font-size: 1.8rem; margin-bottom: 15px; letter-spacing: 2px; }
+        .card-text { color: #aaa; font-size: 0.9rem; margin-bottom: 25px; line-height: 1.7; flex-grow: 1; }
+
+        /* BOTÕES */
+        .btn-gallery { 
+            display: block; 
+            width: 100%; 
+            padding: 20px; 
+            background: #1a1a1a; 
+            color: var(--gold); 
+            text-decoration: none; 
+            font-weight: 600; 
+            border: 1px dashed var(--gold); 
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+        .btn-gallery:hover { background: var(--gold); color: #000; border-style: solid; }
+
+        .card-buttons { display: flex; gap: 10px; }
+        .btn { flex: 1; padding: 16px; text-decoration: none; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; text-align: center; transition: 0.3s; letter-spacing: 1px; }
+        .btn-primary { background: var(--gold); color: #000; }
+        .btn-secondary { border: 1px solid var(--gold); color: var(--gold); }
+
+        /* WHATSAPP FIXED */
+        .whatsapp-float { 
+            position: fixed; bottom: 30px; right: 30px; background: #25d366; 
+            width: 65px; height: 65px; border-radius: 50%; display: flex; 
+            align-items: center; justify-content: center; font-size: 32px; 
+            color: white; z-index: 1000; box-shadow: 0 8px 20px rgba(0,0,0,0.4); 
+            transition: 0.3s; text-decoration: none;
+        }
+
+        .location-section { padding: 60px 20px; text-align: center; background: #050505; border-top: 1px solid #111; }
+        
+        footer { text-align: center; padding: 60px; color: #444; font-size: 0.8rem; border-top: 1px solid #111; }
+    </style>
+</head>
+<body>
+
+<a href="https://wa.me/5561985309658" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<header>
+    <h1>Rafael<span>Private Brokerage</span></h1>
+</header>
+
+<section class="portfolio">
+    <div class="grid">
+
+        <div class="card">
+            <div class="card-content">
+                <span class="card-tag">Exclusividade</span>
+                <h3 class="card-title">Diamante</h3>
+                <p class="card-text">Apartamentos lineares de 5 suítes com até 405m². A joia máxima da Emplavi na Quadra 500.</p>
+                
+                <a href="https://postimg.cc/gallery/rW0HnWq" class="btn-gallery" target="_blank">
+                    <i class="fas fa-images"></i> Ver Galeria em Alta Resolução
+                </a>
+
+                <div class="card-buttons">
+                    <a href="https://lead-capture-56.preview.emergentagent.com/" class="btn btn-primary">Dossiê</a>
+                    <a href="https://wa.me/5561985309658" class="btn btn-secondary">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/Dolwptz_wCU"></iframe>
+            </div>
+            <div class="card-content">
+                <span class="card-tag">4 Suítes</span>
+                <h3 class="card-title">Rubi</h3>
+                <p class="card-text">Apartamentos de 4 suítes com 239m² a 257m². Preciosidade e alto padrão de acabamento.</p>
+                
+                <a href="https://postimg.cc/gallery/Cz2j8Wm" class="btn-gallery" target="_blank">
+                    <i class="fas fa-images"></i> Ver Galeria em Alta Resolução
+                </a>
+
+                <div class="card-buttons">
+                    <a href="https://lead-capture-56.preview.emergentagent.com/" class="btn btn-primary">Dossiê</a>
+                    <a href="https://wa.me/5561985309658" class="btn btn-secondary">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/y4Jm8l1yZ3Q"></iframe>
+            </div>
+            <div class="card-content">
+                <span class="card-tag">4 Suítes</span>
+                <h3 class="card-title">Esmeralda</h3>
+                <p class="card-text">Exclusividade em 4 suítes projetadas para o máximo conforto na Quadra 500.</p>
+                
+                <a href="https://postimg.cc/gallery/sgMKjmR" class="btn-gallery" target="_blank">
+                    <i class="fas fa-images"></i> Ver Galeria em Alta Resolução
+                </a>
+
+                <div class="card-buttons">
+                    <a href="https://lead-capture-56.preview.emergentagent.com/" class="btn btn-primary">Dossiê</a>
+                    <a href="https://wa.me/5561985309658" class="btn btn-secondary">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/5bN-meqw9Gc"></iframe>
+            </div>
+            <div class="card-content">
+                <span class="card-tag">2 Quartos</span>
+                <h3 class="card-title">Ametista</h3>
+                <p class="card-text">O melhor 2 quartos do Sudoeste. Plantas inteligentes e lazer diferenciado.</p>
+                
+                <a href="https://postimg.cc/gallery/0jpjdLj" class="btn-gallery" target="_blank">
+                    <i class="fas fa-images"></i> Ver Galeria em Alta Resolução
+                </a>
+
+                <div class="card-buttons">
+                    <a href="https://lead-capture-56.preview.emergentagent.com/" class="btn btn-primary">Dossiê</a>
+                    <a href="https://wa.me/5561985309658" class="btn btn-secondary">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="location-section">
+    <h2 style="font-family: var(--font-title); color: var(--gold); margin-bottom: 20px;">Localização</h2>
+    <a href="https://postimg.cc/gallery/WgYss3j" class="btn-gallery" style="max-width: 400px; margin: 0 auto;" target="_blank">
+        <i class="fas fa-map-marked-alt"></i> Ver Mapas e Localização
+    </a>
+</section>
+
+<footer>
+    <p>RAFAEL PRIVATE BROKERAGE © 2026</p>
+</footer>
+
+</body>
+</html>
+  
